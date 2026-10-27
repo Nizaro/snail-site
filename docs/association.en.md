@@ -6,6 +6,11 @@ snAIl will be carried by a **non-profit association** (being created), so that c
 
 Make robotics, AI and computer-vision education accessible to **every young person aged 8 to 17**, whatever their background.
 
+Two convictions guide the association:
+
+- **Understand, not just use.** We want young people to understand how the systems around them actually work — sensors, algorithms, artificial intelligence — and move from being mere users of technology to people who understand it.
+- **An ethical use of technology.** Every workshop is also a chance to talk about the responsible use of robotics and AI: respect for data, the limits of models, their impact on society.
+
 ## How it works
 
 **Hands-on workshops and clubs** in schools and community venues, supported by this site's [online lessons](lecons/index.md), which teachers use to prepare their sessions.

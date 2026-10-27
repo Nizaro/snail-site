@@ -6,6 +6,11 @@ snAIl sera porté par une **association à but non lucratif** (en cours de créa
 
 Rendre l'éducation à la robotique, à l'IA et à la vision par ordinateur accessible à **tous les jeunes de 8 à 17 ans**, quel que soit leur milieu.
 
+Deux convictions guident l'association :
+
+- **Comprendre, pas seulement utiliser.** Nous voulons que les jeunes comprennent comment fonctionnent les systèmes qui les entourent — capteurs, algorithmes, intelligence artificielle — pour passer du statut de simple utilisateur à celui d'acteur qui comprend la technologie.
+- **Un usage éthique de la technologie.** Chaque atelier est aussi l'occasion de parler d'usage responsable de la robotique et de l'IA : respect des données, limites des modèles, impact sur la société.
+
 ## Fonctionnement
 
 Des **ateliers pratiques et des clubs** dans les écoles et les lieux municipaux, appuyés par les [leçons en ligne](lecons/index.md) de ce site, que les enseignants utilisent pour préparer leurs séances.
