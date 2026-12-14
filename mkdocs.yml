@@ -48,6 +48,7 @@ plugins:
           name: English
           build: true
           site_name: "snAIl — Educational Robotics"
+          copyright: "snAIl — a project by DiscoBot, a non-profit association (registration in progress)"
           nav_translations:
             Accueil: Home
             Le robot: The robot
@@ -81,4 +82,4 @@ nav:
       - Modèle de leçon: lecons/modele.md
   - Association: association.md
 
-copyright: "snAIl — projet associatif de robotique éducative"
+copyright: "snAIl — un projet de DiscoBot, association à but non lucratif (en cours de dépôt)"

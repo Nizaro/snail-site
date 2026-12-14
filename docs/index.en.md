@@ -9,7 +9,13 @@
 - **computer vision**;
 - **path planning**.
 
-The project is carried by a **non-profit association** (being created), so that cost is never the barrier between a young person and robotics.
+The project is carried by **[DiscoBot](association.md)**, a non-profit association (registration in progress), so that cost is never the barrier between a young person and robotics.
+
+## Understanding technology, together
+
+Our goal: for young people to understand **how the technologies around them really work**, so they can approach innovation with curiosity and a critical mind.
+
+By programming the robot themselves, students see what people bring at every step: it is their code that gives the robot its abilities. And they do it **as a group, guided by their teacher**: the platform supports shared work, not time alone with a screen.
 
 ## Two tracks, one robot
 

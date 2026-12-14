@@ -9,7 +9,13 @@
 - la **vision par ordinateur** ;
 - la **planification de trajectoire**.
 
-Le projet est porté par une **association à but non lucratif** (en cours de création), pour que le coût ne soit jamais une barrière entre un jeune et la robotique.
+Le projet est porté par **[DiscoBot](association.md)**, association à but non lucratif (en cours de dépôt), pour que le coût ne soit jamais une barrière entre un jeune et la robotique.
+
+## Comprendre la technologie, ensemble
+
+Notre objectif : que les jeunes comprennent **comment fonctionnent réellement** les technologies qui les entourent, pour aborder les innovations avec curiosité et esprit critique.
+
+En programmant eux-mêmes le robot, les élèves voient ce que l'humain apporte à chaque étape : c'est leur code qui lui donne ses capacités. Et ils le font **en groupe, accompagnés par leur enseignant** : la plateforme est un support de travail en commun, pas un tête-à-tête avec un écran.
 
 ## Deux parcours, un seul robot
 
